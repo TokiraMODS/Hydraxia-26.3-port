@@ -46,9 +46,19 @@ with 26.3.
 
 ## Install
 
-Drop the pack folder into your Terra config packs directory (the folder containing
-`pack.yml`), alongside the Terra 26.3 mod, and select **HYDRAXIA** as the active
-config pack.
+**Important:** Terra requires `pack.yml` to sit at the **root of the zip**. A
+GitHub "Download ZIP" (or zipping the folder itself) wraps everything in a
+top-level folder and Terra will fail with `No pack.yml found in ...zip`.
+
+Build a correct zip with:
+
+```
+./build-pack.sh        # produces Hydraxia-26.3.zip with pack.yml at its root
+```
+
+Then drop `Hydraxia-26.3.zip` into your `plugins/Terra/packs/` directory and
+reload Terra (or select **HYDRAXIA** as the active config pack). Alternatively,
+extract the zip into the packs directory and select the extracted folder.
 
 ## Validation
 
